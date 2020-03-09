@@ -1,1 +1,1 @@
-Welcome to the datablog wiki!
+Ghi lại vài suy nghĩ ngẫu nhiên.
