@@ -1,1 +1,0 @@
-Ghi lại vài suy nghĩ ngẫu nhiên.
